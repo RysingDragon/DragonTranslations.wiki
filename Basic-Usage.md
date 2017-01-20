@@ -1,0 +1,1 @@
+This is a guide on how to use DragonTranslations in development of a plugin.
