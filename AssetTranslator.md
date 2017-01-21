@@ -7,6 +7,9 @@ AssetTranslator assetTranslator = new AssetTranslator(Locales.EN_US);
 The default locale is what Translator#translate(Locale locale, String key) will fall back to if a Locale is entered but can not find the translation for that locale.
 
 The AssetTranslator uses Assets of <code>.lang</code> files. You might be familar with this if you've worked with Minecraft Forge translations before. If not, I'll show a few examples below:
+
+**en_US.lang**
+
 ```
 player.command.success=The command was executed successfully.
 player.command.fail=Something went wrong in the execution of the command.
